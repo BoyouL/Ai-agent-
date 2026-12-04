@@ -1,0 +1,2 @@
+Src_IP,Dst_IP,Protocol,Flow_Duration,Total_Fwd_Packets,Total_Backward_Packets
+192.168.1.88,8.8.4.4,6,N/A,300,0
